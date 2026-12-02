@@ -34,6 +34,9 @@ scripts/__pycache__/
 fp-info-cache
 *.lck
 .python-version
+_autosave*
+*.rpt
+.history/
 
 # Kiri
 .kiri
