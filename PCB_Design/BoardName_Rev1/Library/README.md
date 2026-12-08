@@ -5,7 +5,7 @@
 - From the project root directory, open a terminal and run the following command.
 
   ```bash
-  JLC2KiCadLib LCSC_PART_NUMBER -dir Library -footprint_lib BoardName.pretty
+  JLC2KiCadLib LCSC_PART_NUMBER -dir Library -footprint_lib BoardName.pretty -symbol_lib_dir . -symbol_lib BoardName
   ```
 
 - The command will add the footprint directly to the `BoardName.pretty` library.
